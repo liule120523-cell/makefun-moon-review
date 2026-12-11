@@ -6,6 +6,10 @@
 
 A one-line review of Earth, written in the voice of the Moon after four billion years of watching it.
 
+## Craft
+
+Built from the pattern behind the winning one-liners on similar bounties: a concrete number, a specific true detail, and a twist ending — four billion years of pulling the tides, twelve footprints, one flag and a lost golf ball, and the Moon only ever showing one face.
+
 ## Run it
 
 ```sh
